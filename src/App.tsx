@@ -9,7 +9,7 @@ import './App.css';
 import Services from './components/Services';
 import TheJourney from './components/TheJourney';
 import { useReveal } from './hooks/useReveal';
-import { Design } from './types';
+import type { Design } from './types';
 
 const App: React.FC = () => {
   const [selectedDesign, setSelectedDesign] = useState<Design | null>(null);

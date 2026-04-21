@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import designs from '../data/designs.json';
 import './DesignGallery.css';
-import { Design } from '../types';
+import type { Design } from '../types';
 
 const DesignGallery: React.FC<{ onRequest: (design: Design) => void }> = ({ onRequest }) => {
   const [currentIndex, setCurrentIndex] = useState(0);

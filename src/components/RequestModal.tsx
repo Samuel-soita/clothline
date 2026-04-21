@@ -1,6 +1,6 @@
 import React from 'react';
 import './RequestModal.css';
-import { Design } from '../types';
+import type { Design } from '../types';
 
 interface RequestModalProps {
   design: Design;
