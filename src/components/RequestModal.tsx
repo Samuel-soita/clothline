@@ -1,8 +1,9 @@
 import React from 'react';
 import './RequestModal.css';
+import { Design } from '../types';
 
 interface RequestModalProps {
-  design: any;
+  design: Design;
   onClose: () => void;
 }
 

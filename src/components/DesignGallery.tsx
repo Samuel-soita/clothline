@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import designs from '../data/designs.json';
 import './DesignGallery.css';
+import { Design } from '../types';
 
-const DesignGallery: React.FC<{ onRequest: (design: any) => void }> = ({ onRequest }) => {
+const DesignGallery: React.FC<{ onRequest: (design: Design) => void }> = ({ onRequest }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [activeFilter, setActiveFilter] = useState('All');
 

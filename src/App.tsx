@@ -9,9 +9,10 @@ import './App.css';
 import Services from './components/Services';
 import TheJourney from './components/TheJourney';
 import { useReveal } from './hooks/useReveal';
+import { Design } from './types';
 
 const App: React.FC = () => {
-  const [selectedDesign, setSelectedDesign] = useState<any>(null);
+  const [selectedDesign, setSelectedDesign] = useState<Design | null>(null);
   const [loading, setLoading] = useState(true);
   const revealRef = useReveal();
 
@@ -22,7 +23,7 @@ const App: React.FC = () => {
     return () => clearTimeout(timer);
   }, []);
 
-  const handleOpenRequest = (design: any) => {
+  const handleOpenRequest = (design: Design) => {
     setSelectedDesign(design);
   };
 
