@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "title": "Royal Kente Gala Gown",
+    "description": "Authentic hand-woven Kente patterns meeting modern high-fashion silhouettes.",
+    "imageUrl": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&q=80&w=1200",
+    "category": "African Style",
+    "isExclusive": true
+  },
+  {
+    "id": 2,
+    "title": "Azure Blue Slim-Fit Suit",
+    "description": "Bespoke tailored suit in vibrant cobalt blue, perfect for modern executives.",
+    "imageUrl": "https://images.unsplash.com/photo-1594932224828-b4b059b6f6ee?auto=format&fit=crop&q=80&w=1200",
+    "category": "Suits"
+  },
+  {
+    "id": 3,
+    "title": "Corporate Hospitality Uniform",
+    "description": "Sophisticated and functional uniform design for high-end hospitality services.",
+    "imageUrl": "https://images.unsplash.com/photo-1598032895397-b9472444bf93?auto=format&fit=crop&q=80&w=1200",
+    "category": "Uniforms"
+  },
+  {
+    "id": 4,
+    "title": "Ankara Infinity Wrap",
+    "description": "Versatile Ankara print dress that can be styled in over 10 different ways.",
+    "imageUrl": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&q=80&w=1200",
+    "category": "African Style"
+  },
+  {
+    "id": 5,
+    "title": "Emerald Velvet Tuxedo",
+    "description": "Luxurious emerald green velvet with satin lapels for a bold statement.",
+    "imageUrl": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&q=80&w=1200",
+    "category": "Suits",
+    "isExclusive": true
+  },
+  {
+    "id": 6,
+    "title": "Medical Professional Set",
+    "description": "Premium antimicrobial fabric with a tailored fit for the modern healthcare leader.",
+    "imageUrl": "https://images.unsplash.com/photo-1584432830661-3c569fe46530?auto=format&fit=crop&q=80&w=1200",
+    "category": "Uniforms"
+  },
+  {
+    "id": 7,
+    "title": "Modern Dashiki Ensemble",
+    "description": "Contemporary take on the traditional dashiki, featuring minimalist embroidery.",
+    "imageUrl": "https://images.unsplash.com/photo-1621335352243-7f311c6d36e2?auto=format&fit=crop&q=80&w=1200",
+    "category": "African Style"
+  },
+  {
+    "id": 8,
+    "title": "Crimson Power Suit",
+    "description": "Sharp lines and bold color—a suit designed for maximum impact and confidence.",
+    "imageUrl": "https://images.unsplash.com/photo-1548883354-94bcfe321cbb?auto=format&fit=crop&q=80&w=1200",
+    "category": "Suits"
+  },
+  {
+    "id": 9,
+    "title": "Aviation Captain Uniform",
+    "description": "Classic pilot design with modern lightweight fabrics and gold insignia.",
+    "imageUrl": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e12?auto=format&fit=crop&q=80&w=1200",
+    "category": "Uniforms"
+  },
+  {
+    "id": 10,
+    "title": "Sunset Boubou",
+    "description": "Flowing silk boubou with hand-painted gradients inspired by African sunsets.",
+    "imageUrl": "https://images.unsplash.com/photo-1589156229687-496a31ad1d1f?auto=format&fit=crop&q=80&w=1200",
+    "category": "African Style"
+  },
+  {
+    "id": 11,
+    "title": "Mustard Yellow Three-Piece",
+    "description": "Elegant wool-blend suit in a warm mustard hue, featuring a custom waistcoat.",
+    "imageUrl": "https://images.unsplash.com/photo-1534030347209-467a5b0ad3e6?auto=format&fit=crop&q=80&w=1200",
+    "category": "Suits",
+    "isExclusive": true
+  },
+  {
+    "id": 12,
+    "title": "Culinary Chef Signature",
+    "description": "Tailored chef's whites with breathable panels and custom logo embroidery.",
+    "imageUrl": "https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&q=80&w=1200",
+    "category": "Uniforms"
+  },
+  {
+    "id": 13,
+    "title": "Tribal Print Blazer",
+    "description": "A sharp blazer featuring subtle tribal motifs etched into the fabric.",
+    "imageUrl": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=1200",
+    "category": "African Style"
+  },
+  {
+    "id": 14,
+    "title": "Charcoal Herringbone Suit",
+    "description": "Timeless herringbone pattern in a modern slim-cut silhouette.",
+    "imageUrl": "https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&q=80&w=1200",
+    "category": "Suits"
+  },
+  {
+    "id": 15,
+    "title": "School Leadership Uniform",
+    "description": "High-quality academic attire designed for comfort and prestige.",
+    "imageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=1200",
+    "category": "Uniforms"
+  },
+  {
+    "id": 16,
+    "title": "Kaftan Couture",
+    "description": "Intricately embroidered kaftan for the modern gentleman of style.",
+    "imageUrl": "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80&w=1200",
+    "category": "African Style",
+    "isExclusive": true
+  },
+  {
+    "id": 17,
+    "title": "Plum Suede Blazer",
+    "description": "Deep plum suede with hand-finished edges and silk lining.",
+    "imageUrl": "https://images.unsplash.com/photo-1516257984877-a03a80ce0a45?auto=format&fit=crop&q=80&w=1200",
+    "category": "Suits"
+  },
+  {
+    "id": 18,
+    "title": "Tech Security Tactical",
+    "description": "High-durability tactical uniform with integrated utility features.",
+    "imageUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=1200",
+    "category": "Uniforms"
+  },
+  {
+    "id": 19,
+    "title": "Hand-Painted Buba",
+    "description": "Traditional buba set featuring hand-painted motifs by local artists.",
+    "imageUrl": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&q=80&w=1200",
+    "category": "African Style",
+    "isExclusive": true
+  },
+  {
+    "id": 20,
+    "title": "Midnight Navy Peak Lapel",
+    "description": "The ultimate classic—navy wool suit with bold peak lapels.",
+    "imageUrl": "https://images.unsplash.com/photo-1521323563971-492c47945d2c?auto=format&fit=crop&q=80&w=1200",
+    "category": "Suits"
+  }
+]
